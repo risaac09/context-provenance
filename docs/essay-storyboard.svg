@@ -34,7 +34,7 @@
   <rect x="40" y="125" width="2" height="80" fill="#c8923a"/>
   <text x="56" y="142" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="8" fill="#c8923a" letter-spacing="1.5px" font-weight="600">CH 3 — RELATIONAL CONTEXT</text>
   <text x="56" y="158" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">6 months of Arena research (Bergson, Deleuze, Gibson)</text>
-  <text x="56" y="173" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">Book club with Paul — Bergsonism, long runs, Brown campus</text>
+  <text x="56" y="173" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">Book club — Bergsonism, long runs, Brown campus</text>
   <text x="56" y="192" font-family="'EB Garamond', 'Georgia', serif" font-size="10" fill="#6b5f56" font-style="italic">Isaac arrived with a framework. The event landed inside it.</text>
 
   <!-- CH2: Captured at event (right) -->
@@ -66,7 +66,7 @@
   <rect x="500" y="270" width="2" height="75" fill="#8b2e1c"/>
   <text x="516" y="287" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="8" fill="#8b2e1c" letter-spacing="1.5px" font-weight="600">CH 2 — CORRECTIONS</text>
   <text x="516" y="305" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">"Jaren" → "Jaron" · "Entropic" → "Anthropic"</text>
-  <text x="516" y="320" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">"Jesus Anunda" → [percussionist name unresolved]</text>
+  <text x="516" y="320" font-family="'Inter', 'Helvetica Neue', sans-serif" font-size="10" fill="#a89e93">A performer's misheard name → [unresolved]</text>
   <text x="516" y="336" font-family="'EB Garamond', 'Georgia', serif" font-size="9" fill="#6b5f56" font-style="italic">Channel 4 corrected Channels 2 and 3 simultaneously.</text>
 
   <!-- Connectors to phase 3 -->

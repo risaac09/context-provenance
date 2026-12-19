@@ -44,7 +44,7 @@ def build():
     record.add_source(Source(
         channel=ChannelType.RETRIEVED,
         label="Lanier event captions",
-        description="Automated speech-to-text captions from Isaac's recording of Jaron Lanier at Brown, April 23 2026. Captioning model unknown. Contained errors: 'Jaren' for 'Jaron', 'Entropic' for 'Anthropic', 'Jesus Anunda' for 'Jesús Andujar'.",
+        description="Automated speech-to-text captions from Isaac's recording of Jaron Lanier at Brown, April 23 2026. Captioning model unknown. Contained errors: 'Jaren' for 'Jaron', 'Entropic' for 'Anthropic'.",
         retrievable=True,
     ))
     record.add_source(Source(
@@ -62,7 +62,7 @@ def build():
     record.add_source(Source(
         channel=ChannelType.RETRIEVED,
         label="Bergsonism (Deleuze, 1966)",
-        description="Referenced directly in the essay. Isaac was reading this with Paul in a book club that predated the Lanier event. Shaped the Bergson-duration-cutting argument.",
+        description="Referenced directly in the essay. Isaac was reading this in a book club that predated the Lanier event. Shaped the Bergson-duration-cutting argument.",
         retrievable=True,
         url="https://www.zonebooks.org/books/53-bergsonism",
     ))
@@ -100,19 +100,19 @@ def build():
     ))
     record.add_source(Source(
         channel=ChannelType.CONVERSATION,
-        label="Book club with Paul",
-        description="Ongoing Bergsonism reading sessions between Isaac and Paul. Intellectual context that predated and shaped the essay's theoretical framework. Entered the system through Isaac's descriptions in conversation.",
+        label="Book club",
+        description="Ongoing Bergsonism reading sessions between Isaac and one other reader. Intellectual context that predated and shaped the essay's theoretical framework. Entered the system through Isaac's descriptions in conversation.",
         retrievable=False,  # The conversations happened outside the system
     ))
     record.add_source(Source(
         channel=ChannelType.CONVERSATION,
-        label="Post-event conversation with Stephon Alexander",
-        description="Isaac reached out to Stephon after the event. The exchange happened outside any system, so nothing from it is retrievable here.",
+        label="Post-event conversation with an event participant",
+        description="Isaac reached out to a participant after the event. The exchange happened outside any system, so nothing from it is retrievable here.",
         retrievable=False,
     ))
     record.add_source(Source(
         channel=ChannelType.CONVERSATION,
-        label="Post-event exchange with Donnie Aikins",
+        label="Post-event exchange with an attendee",
         description="An exchange after the concert, which entered the essay through Isaac's account of it rather than through any record. Named in the acknowledgments.",
         retrievable=False,
     ))
@@ -162,8 +162,7 @@ def build():
         "current words during cleaning. The essay went through five drafts in "
         "Claude Code sessions, with isaac-voice and stop-slop skills enforcing "
         "voice fidelity across all revisions. Isaac corrected 'Jaren' to 'Jaron', "
-        "'Entropic' to 'Anthropic', and 'Jesus Anunda' to 'Jesús Andujar' "
-        "(Providence-based Latin percussionist, confirmed via Brown's coverage).\n\n"
+        "'Entropic' to 'Anthropic', and one performer's misheard name.\n\n"
         "This provenance record was itself generated with Claude (claude-opus-4-6). "
         "It is a working prototype of the transparency Lanier proposed."
     )
